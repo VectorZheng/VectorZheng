@@ -9,7 +9,7 @@
 - 📖 I'm a Software Engineering (International Class) undergraduate at **GDUT** — **GPA ranked #1 in class** continuously, with **IELTS 6.5** & **CET-6 532** for strong English communication.
 - 🏆 Awarded **Deep Learning Excellence Award** at the **2026 Cambridge Summer Deep Learning Geek Challenge** & **1st Prize** in the 20th FLTRP Cup (Guangdong).
 - 🌱 Building high-compliance **RAG & Document AI** pipelines (**MinerU 3.4.5**, **BGE-M3**, **Milvus**, **Reranker**) with full page-level traceability and rigorous benchmark evaluation.
-- 🤖 Engineering **Multi-Agent orchestration, MCP protocols (stdio / Streamable HTTP)**, and **TypeScript/Cordis** extensions — e.g. [**VeriHire**](https://github.com/VectorZheng/VeriHire) (Apache-2.0), **DSH Agent Hub**, **序场**, and **Mira GitLab Review**.
+- 🤖 Engineering **Multi-Agent orchestration, MCP protocols (stdio / Streamable HTTP)**, and **TypeScript/Cordis** extensions — e.g. [**VeriHire**](https://github.com/VectorZheng/VeriHire) (Apache-2.0), **AegisFlow**,and **Anti-Fraud detectives**.
 - 🛡️ Exploring **Go 1.22** & **Docker Engine SDK** to build isolated execution sandboxes (**AegisFlow**) with strict resource limits and zero container leaks.
 - 🔗 Always ship features with tests, docs, and clear boundaries — never claim unbuilt capabilities as live. Open to **AI Application / Backend Internships**.
 
