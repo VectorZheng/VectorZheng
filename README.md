@@ -1,4 +1,4 @@
-![VectorZheng Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=VectorZheng&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20%26%20Backend%20%7C%20GPA%20Rank%201%20%7C%20IELTS%206.5&descAlignY=62&descSize=18&animation=fadeIn)
+![VectorZheng Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=VectorZheng&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20/%20Backend%20/%20GPA%20Rank%201%20/%20IELTS%206.5&descAlignY=62&descSize=18&animation=fadeIn)
 
 <p align="center">
   <a href="https://github.com/VectorZheng">
